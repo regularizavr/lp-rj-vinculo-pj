@@ -1,0 +1,7 @@
+{
+  "name": "lp-rj-vinculo-pj",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "vinculoempregaticioriodejaneiro.ricardosilvaadvocacia.com.br", "custom_domain": true }]
+}
